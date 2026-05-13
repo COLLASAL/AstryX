@@ -1,0 +1,5 @@
+node_modules
+.env
+*.js.map
+*-base.js
+*-player-script.js
